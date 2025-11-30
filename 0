@@ -1,0 +1,8 @@
+# Initialize git (if not already done)
+git init
+
+# Add all files (respecting .gitignore)
+git add .
+
+# Create initial commit
+git commit -m "Initial commit: React production template"
